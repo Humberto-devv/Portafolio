@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Space Shooter</title>
+
+    <link rel="stylesheet" href="./style.css/styles.css">
+
+</head>
+<body>
+    <div id="info">
+        <div>Puntuación: <span id="score">0</span></div>
+        <div>Nivel: <span id="level">1</span></div>
+    </div>
+    <canvas id="gameCanvas" width="600" height="800"></canvas>
+    <div id="gameOver">
+        <h2>¡Game Over!</h2>
+        <p>Puntuación final: <span id="finalScore">0</span></p>
+        <button onclick="restartGame()">Jugar de Nuevo</button>
+    </div>
+    <div id="controls">
+        ← → para mover | ESPACIO para disparar
+    </div>
+
+   <script src="./script.js/script.js"></script>
+
+</body>
+</html>

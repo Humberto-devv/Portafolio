@@ -1,0 +1,116 @@
+body {
+    background-color: #1a1a1a;
+    color: #e0e0e0;
+    font-family: 'Arial', sans-serif;   
+    margin: 0;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    min-height: 100vh;
+}
+h1 {
+    color: #e7f9ff;
+    text-shadow: 0 0 10px rgba(255, 255, 255, 0.811);
+    margin-bottom: 10px;
+    font-size: 2.5em;
+}
+p {
+    color: #b0b0b0;
+    max-width: 600px;
+    text-align: center;
+    margin-bottom: 30px;
+}
+.periodic-table {
+    display: grid;
+    grid-template-columns: repeat(18, 60px);
+    grid-gap: 5px;
+    background-color: #2a2a2a;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 0 20px rgba(206, 228, 255, 0.897);
+}
+.element {
+    background-color: #333333;
+    border: 1px solid #444444;
+    border-radius: 5px;
+    text-align: center;
+    padding: 5px;
+    font-size: 12px;
+    cursor: pointer;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+.element:hover {
+    transform: scale(1.1);
+    box-shadow: 0 0 10px rgba(255, 255, 255, 0.5);
+    background-color: #444444;
+}
+.element.html {
+    background-color: #ff4d4d;
+}
+.element.body {
+    background-color: #4d91ff;
+}
+.html:hover {
+    transform: scale(1.1);
+    box-shadow: 0 0 15px #ff3700, 0 0 25px #ff2600;
+}
+.element.helio {
+    background-color: #4da8ff;
+}
+.element.empty {
+    background: none;
+    border: none;
+    cursor: default;
+}
+.element.empty:hover {
+    transform: none;
+    box-shadow: none;
+}
+.element.faded {
+    background-color: #444444 !important;
+    opacity: 0.3;
+}
+.category-btn {
+    margin: 5px;
+    padding: 5px 10px;
+    border: none;
+    border-radius: 5px;
+    color: white;
+    cursor: pointer;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+.category-btn:hover {
+    transform: scale(1.1);
+    box-shadow: 0 0 10px rgba(255, 255, 255, 0.5);
+}
+
+
+.category-btn.all { background-color: #002c92; } /* Azul oscuro */
+.category-btn.documento { background-color: #006400; } /* Verde oscuro */
+.category-btn.metadatos { background-color: #9A7D0A; } /* Amarillo oscuro */
+.category-btn.agrupacion { background-color: #8B4513; } /* Naranja oscuro */
+.category-btn.textual { background-color: #8B2252; } /* Rosa oscuro */
+.category-btn.multimedia { background-color: #8B0000; } /* Rojo oscuro */
+.category-btn.tablas { background-color: #1C2526; } /* Azul acero oscuro */
+.category-btn.formulario { background-color: #4A235A; } /* Púrpura oscuro */
+.category-btn.scripting { background-color: #806000; } /* Dorado oscuro */
+.category-btn.interactivas { background-color: #355E3B; } /* Verde lima oscuro */
+.category-btn.semanticas { background-color: #0F514F; } /* Turquesa oscuro */
+.category-btn.ideograficas { background-color: #6A287E; } /* Púrpura medio oscuro */
+.category-btn.edicion { background-color: #8A2BE2; } /* Rosa fuerte oscuro */
+.category-btn.obsoletas { background-color: #404040; } /* Gris oscuro */
+
+.element.documento { background-color: #006400; }
+.element.metadatos { background-color: #9A7D0A; }
+.element.agrupacion { background-color: #8B4513; }
+.element.textual { background-color: #8B2252; }
+.element.multimedia { background-color: #8B0000; }
+.element.tablas { background-color: #1C2526; }
+.element.formulario { background-color: #4A235A; }
+.element.scripting { background-color: #806000; }
+.element.interactivas { background-color: #355E3B; }
+.element.semanticas { background-color: #0F514F; }
+.element.ideograficas { background-color: #6A287E; }
+.element.edicion { background-color: #8A2BE2; }
+.element.obsoletas { background-color: #404040; }

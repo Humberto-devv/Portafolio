@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+
+    <script>
+
+        let nota1, nota2, nota3, promedio;
+
+        nota1 = prompt("Ingresa la primer nota");
+        nota2 = prompt("Ingresa la segunda nota");
+        nota3 = prompt("Ingresa la tercer nota");
+
+        nota1 = parseInt(nota1);
+        nota2 = parseInt(nota2);
+        nota3 = parseInt(nota3);
+
+        promedio = (nota1 + nota2 + nota3) / 3;
+
+        if (promedio >= 4) {
+             document.write('Alumno regular');
+        } else {
+            document.write('Alumno reprobado');
+        }
+
+    </script>
+    <br><br>
+    <footer>
+
+        <a href="ejercicio1.html">Anterior</a>
+        <a href="ejercicio3.html">Siguiente</a>
+
+    </footer>
+    
+</body>
+</html>

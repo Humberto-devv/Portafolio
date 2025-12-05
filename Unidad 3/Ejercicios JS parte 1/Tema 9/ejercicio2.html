@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <script>
+      let a = parseInt(prompt("Ingrese el primer número:"));
+      let b = parseInt(prompt("Ingrese el segundo número:"));
+      let c = parseInt(prompt("Ingrese el tercer número:"));
+
+      if (a === b && b === c) {
+        let resultado = (a + b) * c;
+        document.write(`Resultado: (${a} + ${b}) * ${c} = ${resultado}`);
+      } else {
+        document.write("Los números no son todos iguales.");
+      }
+    </script>
+
+    <br /><br />
+
+    <footer>
+      <a href="ejercicio1.html">Anterior</a>
+      <a href="ejercicio3.html">Siguiente</a>
+    </footer>
+  </body>
+</html>

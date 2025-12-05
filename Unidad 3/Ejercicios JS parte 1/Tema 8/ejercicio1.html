@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+
+    <script>
+
+        let numero1, numero2, numero3;
+
+        numero1 = prompt("Ingresa el primer numero");
+        numero2 = prompt("Ingresa el segundo numero");
+        numero3 = prompt("Ingresa el tercer numero");
+
+        numero1 = parseInt(numero1);
+        numero2 = parseInt(numero2);
+        numero3 = parseInt(numero3);
+        
+        if(numero1 > numero2 && numero1 > numero3){
+            document.write(`El primer numero es mayor <br> Primer numero: ${numero1}`);
+        }else if(numero2 > numero1 && numero2 > numero3){
+            document.write(`El segundo numero es el mayor <br> Segundo numero: ${numero2}`);
+        }else if(numero3 > numero1 && numero3 > numero2){
+            document.write(`El tercer numero es el mayor <br> Tercer numero: ${numero3}`);
+        }else{
+            document.write("Los tres numeros son iguales");
+        }
+
+    </script>
+
+    <br><br>
+
+    <footer>
+
+        <a href="ejercicio2.html">Siguiente</a>
+
+    </footer>
+</body>
+</html>

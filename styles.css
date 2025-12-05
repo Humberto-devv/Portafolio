@@ -1,0 +1,227 @@
+/* Estilos generales */
+body {
+    background-color: #000000; /* Negro carbon */
+    color: #ffffff; /* Blanco para contraste */
+    font-family: 'Arial', sans-serif;
+    margin: 0;
+    padding: 0;
+    line-height: 1.6;
+}
+
+header {
+    background-color: #111111; /* Negro un poco más claro para el header */
+    padding: 20px;
+    text-align: center;
+}
+
+.header-content h1 {
+    color: #FF4500;
+    text-shadow: 0 0 10px #ff2a00;
+}
+
+nav ul {
+    list-style: none;
+    padding: 0;
+}
+
+nav ul li {
+    display: inline;
+    margin: 0 15px;
+}
+
+nav ul li a {
+    color: #D0D0D0; /* Morado neon */
+    text-decoration: none;
+    transition: color 0.3s;
+}
+
+nav ul li a:hover {
+    color: #FF4500; /* Rojo neon en hover */
+    text-shadow: 0 0 15px #FF4500; /* Efecto neon en hover */
+}
+
+/* Secciones */
+section {
+    padding: 50px 20px;
+    text-align: center;
+}
+
+h2 {
+    color: #B8F1F1; /* Morado neon para títulos */
+    text-shadow: 0 0 8px #B8F1F1; /* Efecto neon */
+}
+
+.hero-content {
+    max-width: 800px;
+    margin: auto;
+}
+
+.profile-img {
+    border-radius: 50%;
+    border: 3px solid #00BFFF; /* Borde azul neon */
+    box-shadow: 0 0 20px #00BFFF; /* Efecto neon */
+}
+
+.btn {
+    display: inline-block;
+    padding: 10px 20px;
+    background-color: transparent;
+    border: 2px solid #ffffff;
+    color: #ffffff;
+    text-decoration: none;
+    margin: 10px;
+    transition: all 0.3s;
+}
+
+.neon-purple {
+    border-color: #9400D3;
+    color: #9400D3;
+    box-shadow: 0 0 10px #9400D3;
+}
+
+.neon-purple:hover {
+    background-color: #9400D3;
+    color: #000000;
+    box-shadow: 0 0 20px #9400D3;
+}
+
+.neon-blue {
+    border-color: #00BFFF;
+    color: #00BFFF;
+    box-shadow: 0 0 10px #00BFFF;
+}
+
+.neon-blue:hover {
+    background-color: #00BFFF;
+    color: #000000;
+    box-shadow: 0 0 20px #00BFFF;
+}
+
+.neon-red {
+    border-color: #FF4500;
+    color: #FF4500;
+    box-shadow: 0 0 10px #FF4500;
+}
+
+.neon-red:hover {
+    background-color: #FF4500;
+    color: #000000;
+    box-shadow: 0 0 20px #FF4500;
+}
+
+.neon-yellow {
+    border-color: #d3cc00;
+    color: #d3cc00;
+    box-shadow: 0 0 10px #d3cc00;
+}
+
+.neon-yellow:hover {
+    background-color: #d3cc00;
+    color: #000000;
+    box-shadow: 0 0 20px #d3cc00;
+}
+
+/* Habilidades */
+.skills-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.skill-item {
+    margin: 20px;
+    padding: 20px;
+    background-color: #1a1a1a; /* Negro medio para contraste */
+    border-radius: 10px;
+    width: 200px;
+    text-align: center;
+}
+
+.skill-item i {
+    font-size: 40px;
+    margin-bottom: 10px;
+}
+
+.neon-blue { color: #00BFFF; text-shadow: 0 0 10px #00BFFF; }
+.neon-purple { color: #9400D3; text-shadow: 0 0 10px #9400D3; }
+.neon-red { color: #FF4500; text-shadow: 0 0 10px #FF4500; }
+.neon-yellow { color: #ffe600; text-shadow: 0 0 10px #fff700; }
+
+/* Proyectos */
+.projects-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.project-item {
+    background-color: #1a1a1a;
+    margin: 20px;
+    padding: 20px;
+    border-radius: 10px;
+    width: 300px;
+}
+
+/* Formulario de contacto */
+#contact-form {
+    max-width: 600px;
+    margin: auto;
+}
+
+#contact-form input, #contact-form textarea {
+    width: 100%;
+    padding: 10px;
+    margin: 10px 0;
+    background-color: #333333;
+    color: #ffffff;
+    border: 1px solid #b8c5f1;
+}
+
+footer {
+    background-color: #111111;
+    padding: 20px;
+    text-align: center;
+    color: #777777;
+}
+
+.php {
+    color: #9400D3;
+    text-shadow: 0 0 10px #9e00d3;
+}
+
+.js {
+    color: #ece400;
+    text-shadow: 0 0 10px #fff50a;
+}
+
+.azulito{
+    color: #1F51FF;
+    text-shadow: 0 0 10px #481fff;
+}
+
+.verdecito{
+    color: #008443;
+    text-shadow: 0 0 10px #008443;
+}
+
+.rn{
+    color: #00b3ff;
+    text-shadow: 0 0 10px #00aaff;
+}
+
+.htmlcito{
+    color: #ff2301;
+    text-shadow: 0 0 10px #ef2000;
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+    nav ul li {
+        display: block;
+        margin: 10px 0;
+    }
+    
+    .skills-container, .projects-container {
+        flex-direction: column;
+    }
+}

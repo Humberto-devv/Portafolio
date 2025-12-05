@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <script>
+      let x = parseInt(prompt("Ingrese la coordenada X:"));
+      let y = parseInt(prompt("Ingrese la coordenada Y:"));
+
+      if (x > 0 && y > 0) {
+        document.write("📍 El punto está en el 1º Cuadrante.");
+      } else if (x < 0 && y > 0) {
+        document.write("📍 El punto está en el 2º Cuadrante.");
+      } else if (x < 0 && y < 0) {
+        document.write("📍 El punto está en el 3º Cuadrante.");
+      } else if (x > 0 && y < 0) {
+        document.write("📍 El punto está en el 4º Cuadrante.");
+      } else if (x === 0 && y === 0) {
+        document.write("📍 El punto está en el origen.");
+      } else if (x === 0) {
+        document.write("📍 El punto está sobre el eje Y.");
+      } else if (y === 0) {
+        document.write("📍 El punto está sobre el eje X.");
+      }
+    </script>
+
+    <br /><br />
+
+    <footer>
+      <a href="ejercicio3.html">Anterior</a>
+      <a href="ejercicio5.html">Siguiente</a>
+    </footer>
+  </body>
+</html>

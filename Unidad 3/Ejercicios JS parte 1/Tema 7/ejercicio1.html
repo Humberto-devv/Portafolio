@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+
+    <script>
+
+        let numero1, numero2;
+
+        numero1 = prompt("Ingresa el primer numero");
+        numero2 = prompt("Ingresa el segundo numero");
+
+        numero1 = parseInt(numero1);
+        numero2 = parseInt(numero2);
+
+        if (numero1 > numero2) {
+            let suma = numero1 + numero2;
+            let diferencia = numero1 - numero2;
+             document.write(`El primer numero es el mayor <br> La suma de los numeros es ${numero1} y la diferencia entre ambos numeros es de ${diferencia}`);
+        } else {
+            let producto = numero1 * numero2;
+            let division = numero1 / numero2;
+             document.write(`El primer numero es el menor <br> El producto de ambos numeros es ${producto} y la division entre ambos numeros es ${division}`);
+        }
+
+    </script>
+    <br><br>
+    <footer>
+
+        <a href="ejercicio2.html">Siguiente</a>
+
+    </footer>
+
+</body>
+</html>

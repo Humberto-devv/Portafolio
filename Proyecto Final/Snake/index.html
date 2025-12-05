@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Snake Clásico</title>
+    <link rel="stylesheet" href="./styles/styles.css" class="css">
+</head>
+<body>
+    <div id="info">
+        <div>Puntuación: <span id="score">0</span></div>
+    </div>
+    <canvas id="gameCanvas" width="400" height="400"></canvas>
+    <div id="gameOver">
+        <h2>¡Game Over!</h2>
+        <p>Puntuación final: <span id="finalScore">0</span></p>
+        <button onclick="restartGame()">Jugar de Nuevo</button>
+    </div>
+
+    <script src="./scripts/script.js"></script>
+    
+</body>
+</html>

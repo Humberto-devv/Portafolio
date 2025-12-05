@@ -1,0 +1,565 @@
+   /* Estilos generales */
+    * {
+      box-sizing: border-box;
+    }
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background-color: #f9f9f9;
+      line-height: 1.6;
+    }
+
+    .main-header {
+      background-color: #2c3e50;
+      color: white;
+      padding: 20px 0;
+    }
+    .logo {
+      font-size: 20px;
+      font-weight: bold;
+    }
+
+   .navbar {
+  display: flex;
+  align-items: center;
+  max-width: 90%;
+  margin: 0 auto;
+  padding: 5 10px;
+  overflow-x: auto;
+  white-space: nowrap;
+  scrollbar-width: thin; /* Firefox */
+  scrollbar-color: #bdc3c7 transparent; /* Firefox */
+}
+.navbar::-webkit-scrollbar {
+  height: 15px; /* Chrome/Safari */
+}
+.navbar::-webkit-scrollbar-thumb {
+  background: #bdc3c7;
+  border-radius: 3px;
+}
+.nav-links {
+  display: flex;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  gap: 5px;
+}
+.nav-links a {
+  padding: 8px 15px;
+  text-decoration: none;
+  color: white;
+  background: #3498db;
+  border-radius: 20px;
+  font-size: 14px;
+  min-width: 60px;
+  text-align: center;
+}
+.nav-links a.active,
+.nav-links a:hover {
+  background: #2980b9;
+}
+
+    .container {
+      max-width: 1000px;
+      margin: 20px auto;
+      padding: 0 20px;
+    }
+
+    .tab-content {
+      display: none;
+      padding: 25px;
+      background: white;
+      border-radius: 8px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    }
+
+    .tab-content.active {
+      display: block;
+    }
+
+    h2 {
+      margin-top: 0;
+      color: #2c3e50;
+    }
+
+    /* === Estilos específicos por ejercicio === */
+
+    /* Ejercicio 21 */
+    #ej21 h1, #ej21 h2, #ej21 h3 {
+      border-top: 1px solid black;
+      border-bottom: 1px solid black;
+      padding: 5px 0;
+    }
+
+    /* Ejercicio 22 */
+    .padding1 { padding: 10px; background: #ecf0f1; margin: 8px 0; }
+    .padding2 { padding: 20px 5px; background: #d5dbdb; margin: 8px 0; }
+    .padding3 { padding: 5px 15px 10px 20px; background: #bdc3c7; margin: 8px 0; }
+
+    /* Ejercicio 23 */
+    #ej23 h1 { margin: 20px 0 10px 30px; }
+    #ej23 h2 { margin: 15px 10px 5px 20px; }
+    #ej23 h3 { margin: 10px 5px 0 10px; }
+
+    /* Ejercicio 24 */
+    #ej24 h1 {
+      background-image: url('fondo.jpg');
+      background-size: cover;
+      background-repeat: no-repeat;
+      color: white;
+      padding: 20px;
+    }
+
+    /* Ejercicio 25 */
+    #ej25 * {
+      font-family: Arial, sans-serif;
+      color: #333;
+      margin: 8px;
+      padding: 4px;
+    }
+
+    /* Ejercicio 26 */
+    #ej26 a:hover {
+      font-size: 20px;
+      background-color: yellow;
+    }
+
+    /* Ejercicio 27 */
+    #ej27 a {
+      text-decoration: line-through;
+    }
+
+    /* Ejercicio 28 */
+    #ej28 .menu-vertical {
+      list-style: none;
+      padding: 0;
+    }
+    #ej28 .menu-vertical li {
+      margin: 4px 0;
+    }
+    #ej28 .menu-vertical a {
+      display: table;
+      padding: 10px;
+      border: 1px solid black;
+      text-decoration: none;
+      color: rgb(240, 16, 16);
+      width: 200px;
+      text-align: center;
+    }
+    #ej28 .menu-vertical a:hover {
+      background-color: #f0f0f0;
+    }
+
+    /* Ejercicio 29 */
+    #ej29 .menu-h {
+      list-style: none;
+      padding: 0;
+      margin: 4px 0;
+    }
+    #ej29 .menu-h li {
+      display: inline-block;
+      margin-right: 1px;
+    }
+    #ej29 .menu-h a {
+      text-decoration: none;
+      padding: 8px 40px;
+      border: 1px solid #ccc;
+      color: red;
+      text-align: center;
+      width: 200px;
+    }
+    #ej29 .menu-v {
+      list-style: none;
+      padding: 0;
+    }
+    #ej29 .menu-v li {
+      display: table;
+      margin: 4px 0;
+    }
+    #ej29 .menu-v a {
+      display: block;
+      text-align: center;
+      width: 200px;
+      color: red;
+      padding: 5px 40px;
+      text-decoration: none;
+      border: 1px solid #ccc;
+    }
+
+    /* Ejercicio 30 */
+    .parrafoestrecho {
+      width: 200px;
+      text-align: justify;
+      padding: 10px;
+    }
+
+    /* Ejercicio 31 */
+    #ej31 .contenedor {
+      padding: 0.5rem;
+      border: 1px solid #ccc;
+      background: #f8f9fa;
+    }
+
+    /* Ejercicio 32 */
+    #ej32 p {
+      margin: 0;
+      padding: 10px;
+    }
+    .c1 { background-color: #000; color: white; }
+    .c2 { background-color: #111; color: white; }
+    .c3 { background-color: #222; color: white; }
+    .c4 { background-color: #333; color: white; }
+    .c5 { background-color: #444; color: white; }
+    .c6 { background-color: #555; color: white; }
+    .c7 { background-color: #666; color: white; }
+    .c8 { background-color: #777; color: black; }
+    .c9 { background-color: #888; color: black; }
+    .c10 { background-color: #999; color: black; }
+    .c11 { background-color: #aaa; color: black; }
+    .c12 { background-color: #bbb; color: black; }
+    .c13 { background-color: #ccc; color: black; }
+    .c14 { background-color: #ddd; color: black; }
+    .c15 { background-color: #eee; color: black; }
+    .c16 { background-color: #fff; color: black; }
+
+    /* Ejercicio 33 */
+    #ej33 ol { margin: 0; padding-left: 20px; }
+    #ej33 .crosshair { cursor: crosshair; }
+    #ej33 .default { cursor: default; }
+    #ej33 .pointer { cursor: pointer; }
+    #ej33 .move { cursor: move; }
+    #ej33 .e-resize { cursor: e-resize; }
+    #ej33 .ne-resize { cursor: ne-resize; }
+    #ej33 .nw-resize { cursor: nw-resize; }
+    #ej33 .n-resize { cursor: n-resize; }
+    #ej33 .se-resize { cursor: se-resize; }
+    #ej33 .sw-resize { cursor: sw-resize; }
+    #ej33 .s-resize { cursor: s-resize; }
+    #ej33 .w-resize { cursor: w-resize; }
+    #ej33 .text { cursor: text; }
+    #ej33 .wait { cursor: wait; }
+    #ej33 .help { cursor: help; }
+    #ej33 .auto { cursor: auto; }
+
+    /* Ejercicio 34 */
+    .campo {
+      color: #666;
+      background-color: #ffa;
+      padding: 5px;
+    }
+
+    /* Ejercicio 35 */
+    #ej35 table {
+      width: 100%;
+      border-collapse: collapse;
+    }
+    #ej35 thead th {
+      background: white;
+      color: rgb(0, 0, 0);
+    }
+    #ej35 tbody th,
+    #colum {
+      background-color: #4d96eb;
+      border: 1px solid #000000;
+      color: yellow;
+      padding: 8px;
+      width: 150px;
+      text-align: center;
+    }
+    #colum2 {
+    background-color: #eb7f4d;
+      border: 1px solid #000000;
+      color: rgb(0, 0, 0);
+      padding: 8px;
+      width: 150px;
+      text-align: center;
+    }
+   
+
+    /* Ejercicio 36 */
+
+    #ej36 p {
+  margin: 0;
+  padding: 10px;
+  background: #eef109;
+}
+
+#ej36 p:first-child {
+  margin-bottom: 0; 
+}
+
+#ej36 .parrafo2 {
+  position: relative;
+  top: -20px; 
+  z-index: 1; 
+}
+
+    /* Ejercicio 37 */
+    #ej37 .cabecera {
+      position: static;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 50px;
+      background: #df646a;
+      color: rgb(0, 0, 0);
+      padding: 10px;
+      box-sizing: border-box;
+    }
+    #ej37 .columna-izq {
+      position: static;
+      top: 10px;
+      left: 50;
+      width: 110px;
+      background: #f0e224;
+      color: rgb(0, 0, 0);
+      padding: 10px;
+      display: table;
+      box-sizing: border-box;
+    }
+
+    /* Ejercicio 38 */
+  #ej38 {
+  position: relative; /* Contenedor padre con posición relativa */
+  min-height: 400px;
+  padding: 20px;
+}
+
+#ej38 .caja1 {
+  position: absolute;
+  top: 135px;
+  left: 80px;
+  width: 170px;
+  height: 170px;
+  background: rgb(218, 218, 218); /* gris claro */
+  z-index: 3; /* arriba */
+  color: white;
+  padding: 10px;
+  border: 1px solid #000;
+}
+
+#ej38 .caja2 {
+  position: absolute;
+  top: 95px;   /* ligeramente más abajo que caja1 */
+  left: 45px;  /* ligeramente más a la derecha que caja1 */
+  width: 250px;
+  height: 250px;
+  background: rgb(145, 145, 145); /* gris oscuro */
+  z-index: 2; /* medio */
+  color: white;
+  padding: 10px;
+  border: 1px solid #000;
+}
+
+#ej38 .caja3 {
+  position: absolute;
+  top: 70px;   /* aún más abajo */
+  left: 20px;  /* aún más a la derecha */
+  width: 300px;
+  height: 300px;
+  background: rgb(0, 0, 0); /* negro */
+  z-index: 1; /* abajo */
+  color: white;
+  padding: 10px;
+  border: 1px solid #000;
+}
+
+    /* Ejercicio 39 */
+    #barrainferior {
+      position: fixed;
+      bottom: 0;
+      width: 100%;
+      height: 50px;
+      background-color: black;
+      color: white;
+      text-align: center;
+      line-height: 50px;
+      z-index: 1000;
+    }
+    #barralateralderecha {
+      position: fixed;
+      right: 0;
+      top: 0;
+      width: 200px;
+      height: 100%;
+      background-color: #eee;
+      padding: 10px;
+      box-sizing: border-box;
+      z-index: 999;
+    }
+
+    /* Ejercicio 40 */
+    #ej40 .contenedor {
+      position: relative;
+      padding-top: 20px;
+    }
+    #ej40 .columna1 {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 200px;
+      background: #ecf0f1;
+      padding: 10px;
+    }
+    #ej40 .columna2 {
+      margin-left: 220px;
+      padding: 10px;
+      background: rgb(241, 239, 87);
+    }
+
+    /* Ejercicio 41 */
+    .letragrande {
+      float: left;
+      font-size: 300%;
+      line-height: 0.8;
+      margin-right: 8px;
+      color: #2c3e50;
+    }
+
+    /* Ejercicio 45 */
+    #ej45 .contenedor {
+      width: 780px;
+      margin: 0 auto;
+    }
+    #ej45 .cabecera {
+      background: #3498db;
+      color: white;
+      padding: 10px;
+      text-align: center;
+    }
+    #ej45 .columnas {
+      display: flex;
+    }
+    #ej45 .col1, #ej45 .col2 {
+      padding: 10px;
+      background: #f9f9f9;
+    }
+    #ej45 .col1 { width: 30%; }
+    #ej45 .col2 { width: 70%; }
+    #ej45 .pie {
+      background: #2c3e50;
+      color: white;
+      text-align: center;
+      padding: 10px;
+    }
+
+    /* Ejercicio 46 */
+    #ej46 .contenedor {
+      width: 780px;
+      margin: 0 auto;
+    }
+    #ej46 .cabecera {
+      background: #27ae60;
+      color: white;
+      padding: 10px;
+      text-align: center;
+    }
+    #ej46 .columnas {
+      display: flex;
+    }
+    #ej46 .col {
+      padding: 10px;
+      background: #f9f9f9;
+      flex: 1;
+      text-align: center;
+    }
+    #ej46 .pie {
+      background: #2c3e50;
+      color: white;
+      text-align: center;
+      padding: 10px;
+    }
+
+    /* Ejercicio 49 */
+    #ej49 ol > li {
+      color: blue;
+    }
+    #ej49 ul li {
+      color: red;
+    }
+
+    /* Ejercicio 50 */
+    #ej50 h1 + p {
+      text-indent: 30px;
+    }
+
+    /* Ejercicio 51 */
+    input[type="text"] {
+      background-color: yellow;
+      padding: 5px;
+    }
+        input[type="email"] {
+      background-color: yellow;
+      padding: 5px;
+      width: 250px;
+    }
+
+    /* Ejercicio 52 */
+    #ej52 p:first-child {
+      border-top: 1px solid black;
+    }
+    #ej52 p:last-child {
+      border-bottom: 1px solid black;
+    }
+
+    /* Ejercicio 53 */
+    #ej53 ol:nth-of-type(1) li:nth-child(even) {
+      text-decoration: underline;
+    }
+    #ej53 ol:nth-of-type(1) li:nth-child(odd) {
+      text-decoration: line-through;
+    }
+    #ej53 ol:nth-of-type(2) li:nth-child(4n) {
+      color: green;
+    }
+
+    /* Ejercicio 54 */
+    #ej54 strong:first-of-type {
+      color: red;
+      font-weight: bold;
+    }
+
+    /* Ejercicio 55 */
+    #ej55 table tr:only-child {
+      background: yellow;
+      width: 250px;
+    }
+
+    /* Ejercicio 56 */
+    #ej56 td:empty {
+      background: yellow;
+      width: 250px;
+    }
+
+    /* Ejercicio 57 */
+    #ej57 ol li::first-letter {
+      text-decoration: underline;
+    }
+
+    /* Ejercicio 58 */
+    #ej58 p::before {
+      content: "- ";
+    }
+
+    /* Ejercicio 59 */
+    #ej59 .texto-columnas {
+      column-gap: 20px;
+      column-rule: 1px solid #ccc;
+      padding: 10px;
+    }
+    @media (max-width: 767px) {
+      #ej59 .texto-columnas {
+        column-count: 1;
+      }
+    }
+    @media (min-width: 768px) and (max-width: 1199px) {
+      #ej59 .texto-columnas {
+        column-count: 2;
+      }
+    }
+    @media (min-width: 1200px) {
+      #ej59 .texto-columnas {
+        column-count: 3;
+      }
+    }

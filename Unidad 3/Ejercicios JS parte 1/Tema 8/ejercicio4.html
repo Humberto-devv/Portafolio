@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Evaluación de Postulante</title>
+  </head>
+  <body>
+    <script>
+      // Solicitar datos al usuario
+      let nombre = prompt("Ingrese el nombre del postulante:");
+      let totalPreguntas = parseInt(
+        prompt("Ingrese la cantidad total de preguntas realizadas:")
+      );
+      let respuestasCorrectas = parseInt(
+        prompt("Ingrese la cantidad de respuestas correctas:")
+      );
+
+      // Validación básica
+      if (
+        isNaN(totalPreguntas) ||
+        isNaN(respuestasCorrectas) ||
+        totalPreguntas <= 0 ||
+        respuestasCorrectas < 0 ||
+        respuestasCorrectas > totalPreguntas
+      ) {
+        document.write("Datos inválidos. Verifica los valores ingresados.");
+      } else {
+        // Calcular porcentaje
+        let porcentaje = (respuestasCorrectas / totalPreguntas) * 100;
+        let nivel;
+
+        // Determinar nivel
+        if (porcentaje >= 90) {
+          nivel = "Nivel superior";
+        } else if (porcentaje >= 75) {
+          nivel = "Nivel medio";
+        } else if (porcentaje >= 50) {
+          nivel = "Nivel regular";
+        } else {
+          nivel = "Fuera de nivel";
+        }
+
+        // Mostrar resultados
+        document.write(`<h2>Resultado de Evaluación</h2>`);
+        document.write(`Postulante: <strong>${nombre}</strong><br>`);
+        document.write(
+          `Porcentaje de respuestas correctas: <strong>${porcentaje.toFixed(
+            2
+          )}%</strong><br>`
+        );
+        document.write(`Nivel obtenido: <strong>${nivel}</strong>`);
+      }
+    </script>
+
+    <br /><br />
+    <footer>
+      <a href="ejercicio3.html">Anterior</a>
+    </footer>
+  </body>
+</html>

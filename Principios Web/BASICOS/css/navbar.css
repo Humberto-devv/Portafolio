@@ -1,0 +1,45 @@
+.navbar {
+            background-color: #333; /* Color de fondo */
+            overflow: hidden;
+            pos.navbar {
+            background-color: #333; /* Color de fondo */
+            overflow: hidden;
+            position: fixed; /* Fija la barra en la parte superior */
+            top: 0;
+            width: 100%; /* Ocupa todo el ancho */
+        }
+
+        /* Estilos para los enlaces de la barra */
+        .navbar a {
+            float: left;
+            display: block;
+            color: white; /* Color del texto */
+            text-align: center;
+            padding: 14px 20px;
+            text-decoration: none;
+            font-family: Arial, sans-serif;
+        }
+
+        /* Efecto al pasar el ratón */
+        .navbar a:hover {
+            background-color: #555;
+        }ition: fixed; /* Fija la barra en la parte superior */
+            top: 0;
+            width: 100%; /* Ocupa todo el ancho */
+        }
+
+        /* Estilos para los enlaces de la barra */
+        .navbar a {
+            float: left;
+            display: block;
+            color: white; /* Color del texto */
+            text-align: center;
+            padding: 14px 20px;
+            text-decoration: none;
+            font-family: Arial, sans-serif;
+        }
+
+        /* Efecto al pasar el ratón */
+        .navbar a:hover {
+            background-color: #555;
+        }

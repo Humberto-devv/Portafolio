@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <script>
+      let sueldo = parseFloat(prompt("Ingrese el sueldo del operario:"));
+      let antiguedad = parseInt(prompt("Ingrese los años de antigüedad:"));
+
+      if (sueldo < 500 && antiguedad >= 10) {
+        sueldo *= 1.2;
+        document.write(`💰 Sueldo con aumento del 20%: $${sueldo.toFixed(2)}`);
+      } else if (sueldo < 500 && antiguedad < 10) {
+        sueldo *= 1.05;
+        document.write(`💰 Sueldo con aumento del 5%: $${sueldo.toFixed(2)}`);
+      } else {
+        document.write(`💼 Sueldo sin cambios: $${sueldo.toFixed(2)}`);
+      }
+    </script>
+
+    <br /><br />
+
+    <footer>
+      <a href="ejercicio4.html">Anterior</a>
+    </footer>
+  </body>
+</html>
